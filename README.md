@@ -1,3 +1,23 @@
+# My WallHammer
+
+My attempt to setup the WallHammer example in Vite/TypeScript/React
+
+https://phaser.io/news/2024/04/phaser-by-example-book (WallHammer is the third example)
+
+## Setup
+
+```
+yarn install
+
+yarn dev
+
+# Yarn PnP support in VSCode
+yarn dlx @yarnpkg/sdks vscode
+```
+
+
+# Original Readme
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
